@@ -12,5 +12,9 @@
 **Params**
 
 - title `string` - The title of the book.  
-- author `string` - The author of the book.  
+- author `string` - The author of the book.
+
+Example:
+
+    var book = new Book('Game of Thrones','George R.R. Martin');  
 
